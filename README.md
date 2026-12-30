@@ -2,6 +2,12 @@
 
 **Research status** — We can encode the multiplicative square-power data in a big Witt ring, correct a projection error, and recover the valuation of a rooted parameter without choosing an inverse root. The step from those data to an independently controlled volume remains open here. This repository does **not** establish IUT III, Corollary 3.12 or the abc conjecture.
 
+## Can the eñe product bound the volume?
+
+[Start with the audit guide](AUDIT.md) for the proof order, exact examples and an offline export for Grok. The [main estimate](height.md) bounds the mean increase in log-volume from two entries of the graded shear. The coefficient on their joint logarithmic height tends to 1/3. The [rational calculation](adelic.md) checks the volume independently using a polynomial made from the rows.
+
+The [union of all common unit choices](union.md) can be much smaller than its coordinate box. In three labels over the 2-adics the union has volume 83/131072 while the box has volume 1/8. Only an estimate for the required region can enter a height argument. The prime-power examples show why an additional arithmetic bound on the entries is essential.
+
 ## What does compatibility require?
 
 In the [Japanese text experiment](NLP.md), retaining two kanji per side alongside kana recovered 143 of 641 eligible masked sequences. Keeping only the ten KMNIST hiragana recovered 11. The proposed modifiers 共通 and 個別 are our test cases. Neither appears in the extracted text.
@@ -62,6 +68,7 @@ Python 3.10 or later, standard library only. Run from the repository root.
 
 ~~~sh
 python3 -B demo.py
+python3 -B height_bound.py
 python3 -B -m unittest discover -v
 ~~~
 
