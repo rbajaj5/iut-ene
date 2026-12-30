@@ -6,10 +6,12 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent
-NOTES = ("AUDIT.md", "height.md", "adelic.md", "union.md", "graded.md",
+NOTES = ("AUDIT.md", "conductor.md", "representative.md", "ramification.md",
+         "fixed_curve.md", "height.md", "adelic.md", "union.md", "graded.md",
          "kummer.md", "repair.md", "sources.md", "spectra.md", "hulls.md",
          "transport.md", "witt.md")
-CODE = ("height_bound.py", "test_height_bound.py", "adelic.py", "test_adelic.py",
+CODE = ("conductor.py", "test_conductor.py", "test_fixed_curve.py",
+        "height_bound.py", "test_height_bound.py", "adelic.py", "test_adelic.py",
         "union_volume.py", "test_union_volume.py", "kummer.py", "test_graded.py",
         "test_kummer.py", "spectra.py", "hulls.py", "transport.py", "witt.py")
 

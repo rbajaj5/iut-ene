@@ -1,10 +1,22 @@
 # The eñe product and the theta link
 
-**Research status** — We can encode the multiplicative square-power data in a big Witt ring, correct a projection error, and recover the valuation of a rooted parameter without choosing an inverse root. The step from those data to an independently controlled volume remains open here. This repository does **not** establish IUT III, Corollary 3.12 or the abc conjecture.
+**Research status** — We can encode the multiplicative square-power data in a big Witt ring, correct a projection error, and recover the valuation of a rooted parameter without choosing an inverse root. We have a weak independent bound for the split box using an external arithmetic theorem. A logarithmic bound for the intended volume remains open here. This repository does **not** establish IUT III, Corollary 3.12 or the abc conjecture.
+
+## Can we bound the auxiliary parameter?
+
+The [discriminant and conductor estimate](conductor.md) treats semistable curves and prescribes the valuations of $t$ at every bad prime. Allowing a [controlled extension](ramification.md), the exact minimum is
+
+$$
+2\ell\min H(t)=\frac{\log\mathrm N\Delta_{\min}(E/F)}{[F:\mathbb Q]}.
+$$
+
+The [representative lemma](representative.md) controls the cost of making a global choice. An independent theorem of von Känel bounds the right side in terms of field degree, absolute field discriminant and conductor norm. The resulting bound grows much faster than their logarithms. A logarithmic estimate at slope $6+\varepsilon$ would itself imply a Szpiro-type inequality. On a [fixed curve](fixed_curve.md), multiplying by units gives unbounded heights with the same finite data, so the choice of representative matters.
+
+[Start the audit](AUDIT.md) for the proof order, worked examples and an offline export for Grok.
 
 ## Can the eñe product bound the volume?
 
-[Start with the audit guide](AUDIT.md) for the proof order, exact examples and an offline export for Grok. The [main estimate](height.md) bounds the mean increase in log-volume from two entries of the graded shear. The coefficient on their joint logarithmic height tends to 1/3. The [rational calculation](adelic.md) checks the volume independently using a polynomial made from the rows.
+The [main estimate](height.md) bounds the mean increase in log-volume from two entries of the graded shear. The coefficient on their joint logarithmic height tends to 1/3. The [rational calculation](adelic.md) checks the volume independently using a polynomial made from the rows.
 
 The [union of all common unit choices](union.md) can be much smaller than its coordinate box. In three labels over the 2-adics the union has volume 83/131072 while the box has volume 1/8. Only an estimate for the required region can enter a height argument. The prime-power examples show why an additional arithmetic bound on the entries is essential.
 
@@ -67,6 +79,7 @@ The shear succeeds by moving information between labels. Whether the arithmetic 
 Python 3.10 or later, standard library only. Run from the repository root.
 
 ~~~sh
+python3 -B conductor.py
 python3 -B demo.py
 python3 -B height_bound.py
 python3 -B -m unittest discover -v
