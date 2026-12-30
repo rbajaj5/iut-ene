@@ -2,6 +2,12 @@
 
 **Research status** — We can encode the multiplicative square-power data in a big Witt ring, correct a projection error, and recover the valuation of a rooted parameter without choosing an inverse root. The step from those data to an independently controlled volume remains open here. This repository does **not** establish IUT III, Corollary 3.12 or the abc conjecture.
 
+## What does compatibility require?
+
+In the [Japanese text experiment](NLP.md), retaining two kanji per side alongside kana recovered 143 of 641 eligible masked sequences. Keeping only the ten KMNIST hiragana recovered 11. The proposed modifiers 共通 and 個別 are our test cases. Neither appears in the extracted text.
+
+There is a mathematical difference between a common **matrix** and a common **rule**. A fixed invertible matrix preserving the unit and all products of the input packets can only permute the labels. A [degree-dependent eñe shear](graded.md) preserves those products and covers the target coordinate box under an explicit valuation condition. It requires an auxiliary choice. Enlarging the image lattice to its box accounts for the entire volume gain.
+
 ## Start with the units
 
 [望月新一の日本語講義録と本稿の仮定](sources.md) records the primary text, with page links and a Japanese summary. The author distinguishes the **unit group** (単数群) from the **value group** (値群). Page 9 makes a Witt-ring analogy. Page 11 places the tuple of square powers on the source side of the theta link. These distinctions lead to a concrete test.
@@ -45,6 +51,9 @@ The shear succeeds by moving information between labels. Whether the arithmetic 
 | [Unit-preserving transport](transport.md) | A monoid-ring lift and an inverse on sizes using $1-aT^n$ |
 | [Integral ghost lattices](hulls.md) | An exact criterion for the reference volume, including the small-prime obstruction |
 | [Spectra and lattices](spectra.md) | The range of hull volumes at fixed Witt series and a labelled correction |
+| [Masked Japanese text](NLP.md) | Eight context settings and a page-level test of the compatibility wording |
+| [Galois actions](kummer.md) | Exact box exponents for one transported action and for all powers together |
+| [Graded eñe shear](graded.md) | Interpolation obstruction, multiplicative construction and an invariant-choice criterion |
 | [Conditional repair](repair.md) | A local witness criterion, a lower bound on denominator costs and the remaining global estimates |
 
 ## Reproduce
@@ -56,7 +65,7 @@ python3 -B demo.py
 python3 -B -m unittest discover -v
 ~~~
 
-The tests use integers and rational numbers. They check the Euler-factor arithmetic against independently computed ghosts, enumerate small lattice images and symmetries, and test the valuation and conjugacy examples. They do not verify a global proof.
+The mathematical tests use exact arithmetic. They check the Euler-factor arithmetic against independently computed ghosts, enumerate small lattice images and symmetries, and test the valuation and conjugacy examples. The text tests use synthetic examples and recorded page totals. See [the method](NLP.md#method-and-reproducibility) for the separate corpus run. The tests do not verify a global proof.
 
 ## Sources and scope
 
