@@ -2,6 +2,20 @@
 
 **Research status** — We can encode the multiplicative square-power data in a big Witt ring, correct a projection error, and recover the valuation of a rooted parameter without choosing an inverse root. We have a weak independent bound for the split box using an external arithmetic theorem. A logarithmic bound for the intended volume remains open here. This repository does **not** establish IUT III, Corollary 3.12 or the abc conjecture.
 
+## How often do bad primes have large multiplicities?
+
+The [excess estimate](excess.md) uses the eñe product to recover the discriminant and expand its excess into a positive divisor sum. For semistable curves over $\mathbb Q$ with $|c_4|\le X^2$, $|c_6|\le X^3$, put
+
+$$
+U_6=\sum_p(v_p(\Delta_{\min})-6)_+\log p.
+$$
+
+For every $\epsilon>0$, the proportion with $U_6>\epsilon\log N$ tends to zero at a [power rate](excess_proof.md). Here $N$ is the conductor. In the box $X=96$, 31,844 of 5,735,935 classes have any positive excess. The limiting probability is approximately 0.5561%.
+
+The exception estimate leaves individual curves unresolved. A [local construction](local_excess.md) prescribes arbitrarily large multiplicities at finitely many primes while all other bad primes have exponent one. The note separates these results from a weaker pointwise bound and a bound after omitting three primes.
+
+[Audit the new proof](AUDIT.md) or run the [enumerator](excess.py).
+
 ## Can we bound the auxiliary parameter?
 
 The [discriminant and conductor estimate](conductor.md) treats semistable curves and prescribes the valuations of $t$ at every bad prime. Allowing a [controlled extension](ramification.md), the exact minimum is
@@ -79,6 +93,7 @@ The shear succeeds by moving information between labels. Whether the arithmetic 
 Python 3.10 or later, standard library only. Run from the repository root.
 
 ~~~sh
+python3 -B excess.py
 python3 -B conductor.py
 python3 -B demo.py
 python3 -B height_bound.py

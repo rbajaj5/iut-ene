@@ -1,8 +1,18 @@
-# Independent audit of the auxiliary height and eñe volume estimates
+# Independent audit of excess multiplicities, heights and volumes
 
 ## Prompt for Grok
 
-Start with the [discriminant and conductor estimate](conductor.md). Try to disprove the exact minimum and the extension bound before reading the tests. State the first unjustified step, if any, and supply a counterexample or corrected hypothesis. Separate theorems about this valuation model from assertions about IUT. A passing test is evidence about the implementation only.
+Independently try to falsify the [bad-prime excess estimate](excess.md) and its [counting proof](excess_proof.md). Work without Szpiro, abc, IUT or any recent claimed proof of those conjectures. Give a verdict on each assertion, identify the earliest error if present and explain whether a weaker conclusion survives. Do not infer a universal bound from a density statement. Separate original calculations from imported theorems.
+
+1. Reconstruct the root products and the diagonal correction in (4). Check the translation at $c_6=0$ and the exact divisions at 2 and 3. Derive the divisor polynomial (5) and weighted first ghost (6), then say precisely what the eñe operation contributes.
+2. Recompute the semistable sample size from the twelve prefixes. Test joint residue counts at 2 and 3, conditional geometric tails, the large-prime sieve and uniformity in the modulus. Identify every use of independence.
+3. Verify (10) using both the interval lengths and the uniform cubic point count. Recover the moment range, the limiting law, and both terms of the exponent in (1). Check the limits with $b=1,6$ and the effect of summing over composite moduli.
+4. Audit the proof for individual curves separately. Check Pasten's admissibility, parity, finite exceptions and powers of the conductor. Can the omitted multiplicities be bounded without assuming the target? Test proposed local arguments against the [prescribed-prime family](local_excess.md).
+5. Reimplement the model enumeration from the Weierstrass coefficients. At $X=96$ look for duplicates or exclusions among the 5,735,935 classes. Verify the 31,844 positive cases, the 41 with $U_6>\log N$ and the example 15.a3. Distinguish a zero-constant bound from a bound with a free additive constant.
+
+## Earlier height argument
+
+Continue with the [discriminant and conductor estimate](conductor.md). Try to disprove the exact minimum and the extension bound before reading the tests. State the first unjustified step, if any, and supply a counterexample or corrected hypothesis. Separate theorems about this valuation model from assertions about IUT. A passing test is evidence about the implementation only.
 
 Return separate verdicts on the following questions.
 
@@ -38,9 +48,10 @@ In particular, look for an upper estimate in arithmetic data that **does not alr
 
 ## Reproduce or export
 
-Python 3.10 or later, standard library only. The first two commands reproduce the curve and three-label examples. The third runs all mathematical and text tests. The last two export a single Markdown file for a reviewer without repository access, either with proofs alone or with the relevant code and tests. These commands do not contact any service.
+Python 3.10 or later, standard library only. The first three commands reproduce the excess table, curve and three-label examples. The fourth runs all mathematical and text tests. The last two export a single Markdown file for a reviewer without repository access, either with proofs alone or with the relevant code and tests. These commands do not contact any service.
 
 ~~~sh
+python3 -B excess.py
 python3 -B conductor.py
 python3 -B height_bound.py
 python3 -B -m unittest discover -v
