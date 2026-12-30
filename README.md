@@ -2,6 +2,21 @@
 
 **Research status** — We can encode the multiplicative square-power data in a big Witt ring, correct a projection error, and recover the valuation of a rooted parameter without choosing an inverse root. We have a weak independent bound for the split box using an external arithmetic theorem. A logarithmic bound for the intended volume remains open here. This repository does **not** establish IUT III, Corollary 3.12 or the abc conjecture.
 
+## How large can the first three multiplicities be?
+
+For semistable elliptic curves over $\mathbb Q$, the [proposed proof](top_proof.md) gives
+
+$$
+m_{(1)}m_{(2)}\ll_\epsilon N^{1+\epsilon}, \qquad
+m_{(1)}m_{(2)}m_{(3)}\ll_\epsilon N^{3/2+\epsilon}.
+$$
+
+The second and third exponents are consequently $\ll_\epsilon N^{1/2+\epsilon}$. The first satisfies this too when it is odd or occurs at a bounded prime. An even multiplicity at a large prime remains a potential exception. The argument uses the eñe product of squared differences with their reciprocals, a bounded-rank group of algebraic numbers, and Yu's estimate for $p$-adic logarithms. It needs independent review.
+
+Among the [41 exceptional curves](exceptions41.csv), the maxima by position are 19, 5 and 2. The [wider scan and explicit family](top_three.md) show why no absolute cap survives. All three exponents can equal $9k$ simultaneously for arbitrarily large $k$.
+
+[Single-file review for Grok](GROK_TOP.md) · [Audit instructions and reproducible checks](AUDIT.md)
+
 ## How often do bad primes have large multiplicities?
 
 The [excess estimate](excess.md) uses the eñe product to recover the discriminant and expand its excess into a positive divisor sum. For semistable curves over $\mathbb Q$ with $|c_4|\le X^2$, $|c_6|\le X^3$, put
@@ -12,7 +27,7 @@ $$
 
 For every $\epsilon>0$, the proportion with $U_6>\epsilon\log N$ tends to zero at a [power rate](excess_proof.md). Here $N$ is the conductor. In the box $X=96$, 31,844 of 5,735,935 classes have any positive excess. The limiting probability is approximately 0.5561%.
 
-The exception estimate leaves individual curves unresolved. A [local construction](local_excess.md) prescribes arbitrarily large multiplicities at finitely many primes while all other bad primes have exponent one. The note separates these results from a weaker pointwise bound and a bound after omitting three primes.
+The density estimate alone leaves individual curves unresolved. A [local construction](local_excess.md) prescribes arbitrarily large multiplicities at finitely many primes while all other bad primes have exponent one. The note separates these results from a weaker pointwise bound and a bound after omitting three primes.
 
 [Audit the new proof](AUDIT.md) or run the [enumerator](excess.py).
 

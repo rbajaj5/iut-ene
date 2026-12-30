@@ -2,6 +2,19 @@
 
 ## Prompt for Grok
 
+Audit the [proposed uniform bounds](top_proof.md) and [41-curve analysis](top_three.md) from scratch. Assume no Szpiro, abc or IUT bound. Give separate verdicts for (T), (P), the explicit fallback, the infinite family and the finite counts. Identify the earliest invalid step, its effect on the exponents and the strongest surviving conclusion. Distinguish a gap from a counterexample. Give exact equation or page numbers for every external input. Use only Japanese originals for statements attributed to Shinichi Mochizuki and German originals for statements attributed to Peter Scholze. Neither is needed here.
+
+1. Derive the ratio polynomial independently. Locate a single letter close to 1, including at 2 and 3. Can it equal 1 or be a nontrivial root of unity? Check the factor of 64 and the normalization of every valuation.
+2. Test every splitting case, especially reducible cubics. Verify the field discriminant exponent at a tame transposition, both pullbacks in the split case and the use of the height of the source element.
+3. Try to force a dependence on the number of bad primes. Check the use of Pasten, the omitted places, the absolute outside mass, the regulator field, the extra lattice direction, the integral basis and the exponent bound.
+4. Check Yu (2013) Theorem 1 against its actual (1.5), (1.6), (1.9), (1.16), (1.20)–(1.24). Test every independent subset, saturation, torsion, ramification and the rank-one exception. Does the residue subgroup estimate survive for dependent inputs? What follows if it fails?
+5. Multiply the local costs and account for every epsilon. Distinguish the joint estimate from a bound on each exponent separately. Identify the large-prime case left open. Test the family with three equal exponents, including the strict exception condition and all other bad primes.
+6. Reproduce the two box enumerations and compare [all rows](exceptions41.csv). Check the different selection rules in the wider catalogue. Passing tests cannot certify a Diophantine estimate.
+
+The [single-file review](GROK_TOP.md) contains this prompt, the proposed proof, the data analysis and the 41 rows. The [reproduction section](top_three.md#reproduction) gives the commands. The full offline export below adds executable checks and the earlier notes.
+
+## Earlier excess argument
+
 Independently try to falsify the [bad-prime excess estimate](excess.md) and its [counting proof](excess_proof.md). Work without Szpiro, abc, IUT or any recent claimed proof of those conjectures. Give a verdict on each assertion, identify the earliest error if present and explain whether a weaker conclusion survives. Do not infer a universal bound from a density statement. Separate original calculations from imported theorems.
 
 1. Reconstruct the root products and the diagonal correction in (4). Check the translation at $c_6=0$ and the exact divisions at 2 and 3. Derive the divisor polynomial (5) and weighted first ghost (6), then say precisely what the eñe operation contributes.
@@ -59,4 +72,4 @@ python3 -B audit_packet.py > /tmp/iut-ene-audit.md
 python3 -B audit_packet.py --code > /tmp/iut-ene-audit-with-code.md
 ~~~
 
-The export contains the audit prompt, proofs and background notes. It excludes the Japanese PDF, the extracted corpus and all Git metadata. Share it only with a reviewer you choose.
+To regenerate the compact review, run `python3 -B audit_packet.py --top > GROK_TOP.md`. The full export contains the audit prompt, proofs and background notes. It excludes the Japanese PDF, the extracted corpus and all Git metadata. Share it only with a reviewer you choose.
