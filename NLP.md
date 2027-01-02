@@ -20,6 +20,12 @@ For example, over the unramified quadratic extension of the 29-adics with rooted
 
 The construction depends on choosing a base-field element of the correct valuation. [An example with two quadratic extensions](graded.md#can-the-auxiliary-choice-be-removed) shows why requiring an invariant choice matters. The remaining questions are whether the arithmetic reconstruction allows such operations and whether the enlarged region admits an independent upper estimate in the same normalization. See [the conditional volume argument](repair.md). No technical statement by Scholze is used. No German primary text was verified for that purpose.
 
+## Can a model keep those choices straight?
+
+The [blind matrix experiment](matrix-pairs/README.md) turns the three readings above into seven pairs of English mathematics questions. For example, a graded shear can choose a different unit for each row. Which tests force **one** auxiliary scalar to work for both rows in **every** degree? Changing a single tested degree reverses the answer. See [the paired questions and responses](matrix-pairs/ANSWERS.md#scalar) and [the argument](matrix-pairs/KEY.md#scalar).
+
+The matrix questions test deductions from explicit assumptions. They do not supply an interpretation of an omitted word in the Japanese text.
+
 ## Masked-text experiment
 
 The [KMNIST project](https://github.com/rois-codh/kmnist#kuzushiji-mnist) supplies ten historical hiragana classes. Its [label inventory](https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist_classmap.csv) is おきすつなはまやれを. The separate Kuzushiji-Kanji dataset covers 3,832 character classes. Recognizing a written character and inferring a new logical condition from surrounding text are different tasks.

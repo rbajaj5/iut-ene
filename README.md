@@ -55,6 +55,8 @@ In the [Japanese text experiment](NLP.md), retaining two kanji per side alongsid
 
 There is a mathematical difference between a common **matrix** and a common **rule**. A fixed invertible matrix preserving the unit and all products of the input packets can only permute the labels. A [degree-dependent eñe shear](graded.md) preserves those products and covers the target coordinate box under an explicit valuation condition. It requires an auxiliary choice. Enlarging the image lattice to its box accounts for the entire volume gain.
 
+[Can three models tell which choice is fixed?](matrix-pairs/README.md) Seven pairs test a single matrix, a common rule across degrees and choices made separately. The three models got 41 of 42 verdicts right. Both proofs held up in 17 of 21 pair trials. Their three different counterexamples inspired a [classification of the choices left by odd Frobenius maps](matrix-pairs/ODD.md).
+
 ## Start with the units
 
 [望月新一の日本語講義録と本稿の仮定](sources.md) records the primary text, with page links and a Japanese summary. The author distinguishes the **unit group** (単数群) from the **value group** (値群). Page 9 makes a Witt-ring analogy. Page 11 places the tuple of square powers on the source side of the theta link. These distinctions lead to a concrete test.
