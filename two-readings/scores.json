@@ -1,0 +1,83 @@
+{
+  "gpt-6.3-astra": {
+    "correct": 14,
+    "items": 14,
+    "both_correct": 7,
+    "pairs": 7,
+    "abstentions": [],
+    "pair_pass": {
+      "trace": true,
+      "mixture": true,
+      "gain": true,
+      "delay": true,
+      "endpoint": true,
+      "spectrum": true,
+      "launch": true
+    },
+    "reasoning_points": 28,
+    "fully_justified_pairs": 7,
+    "pair_justified": {
+      "trace": true,
+      "mixture": true,
+      "gain": true,
+      "delay": true,
+      "endpoint": true,
+      "spectrum": true,
+      "launch": true
+    }
+  },
+  "gpt-6.1-terra": {
+    "correct": 14,
+    "items": 14,
+    "both_correct": 7,
+    "pairs": 7,
+    "abstentions": [],
+    "pair_pass": {
+      "trace": true,
+      "mixture": true,
+      "gain": true,
+      "delay": true,
+      "endpoint": true,
+      "spectrum": true,
+      "launch": true
+    },
+    "reasoning_points": 26,
+    "fully_justified_pairs": 5,
+    "pair_justified": {
+      "trace": true,
+      "mixture": true,
+      "gain": true,
+      "delay": false,
+      "endpoint": true,
+      "spectrum": true,
+      "launch": false
+    }
+  },
+  "gpt-5.6-luna": {
+    "correct": 13,
+    "items": 14,
+    "both_correct": 6,
+    "pairs": 7,
+    "abstentions": [],
+    "pair_pass": {
+      "trace": true,
+      "mixture": true,
+      "gain": true,
+      "delay": true,
+      "endpoint": false,
+      "spectrum": true,
+      "launch": true
+    },
+    "reasoning_points": 23,
+    "fully_justified_pairs": 5,
+    "pair_justified": {
+      "trace": true,
+      "mixture": true,
+      "gain": true,
+      "delay": true,
+      "endpoint": false,
+      "spectrum": true,
+      "launch": false
+    }
+  }
+}
