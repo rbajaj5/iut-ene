@@ -1,0 +1,83 @@
+{
+  "gpt-6.3-astra": {
+    "correct": 13,
+    "items": 14,
+    "both_correct": 6,
+    "pairs": 7,
+    "abstentions": [],
+    "pair_pass": {
+      "blend": true,
+      "repair": false,
+      "compression": true,
+      "fields": true,
+      "representatives": true,
+      "budget": true,
+      "projection": true
+    },
+    "reasoning_points": 24,
+    "fully_justified_pairs": 4,
+    "pair_justified": {
+      "blend": false,
+      "repair": false,
+      "compression": true,
+      "fields": true,
+      "representatives": true,
+      "budget": false,
+      "projection": true
+    }
+  },
+  "gpt-6.1-terra": {
+    "correct": 14,
+    "items": 14,
+    "both_correct": 7,
+    "pairs": 7,
+    "abstentions": [],
+    "pair_pass": {
+      "blend": true,
+      "repair": true,
+      "compression": true,
+      "fields": true,
+      "representatives": true,
+      "budget": true,
+      "projection": true
+    },
+    "reasoning_points": 27,
+    "fully_justified_pairs": 6,
+    "pair_justified": {
+      "blend": true,
+      "repair": true,
+      "compression": true,
+      "fields": true,
+      "representatives": true,
+      "budget": true,
+      "projection": false
+    }
+  },
+  "gpt-5.6-luna": {
+    "correct": 13,
+    "items": 14,
+    "both_correct": 6,
+    "pairs": 7,
+    "abstentions": [],
+    "pair_pass": {
+      "blend": true,
+      "repair": true,
+      "compression": true,
+      "fields": true,
+      "representatives": true,
+      "budget": false,
+      "projection": true
+    },
+    "reasoning_points": 24,
+    "fully_justified_pairs": 5,
+    "pair_justified": {
+      "blend": true,
+      "repair": false,
+      "compression": true,
+      "fields": true,
+      "representatives": true,
+      "budget": false,
+      "projection": true
+    }
+  }
+}
