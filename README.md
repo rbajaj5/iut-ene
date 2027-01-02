@@ -57,6 +57,8 @@ There is a mathematical difference between a common **matrix** and a common **ru
 
 [Can three models tell which choice is fixed?](matrix-pairs/README.md) Seven pairs test a single matrix, a common rule across degrees and choices made separately. The three models got 41 of 42 verdicts right. Both proofs held up in 17 of 21 pair trials. Their three different counterexamples inspired a [classification of the choices left by odd Frobenius maps](matrix-pairs/ODD.md).
 
+[What happens if we leave out 3?](frobenius-pairs/README.md) The [general classification](frobenius-pairs/THEOREM.md) works for any set of omitted primes. Over the 3-adics, the ghost at 9 must match the one at 3 modulo 9. Seven new pairs ask which extra tests recover uniqueness and how much precision the ghosts retain. A [chain-rule calculation](frobenius-pairs/CALCULUS.md) recovers ordinary coefficients by pairing the original derivative with the derivative of the reciprocal.
+
 ## Start with the units
 
 [望月新一の日本語講義録と本稿の仮定](sources.md) records the primary text, with page links and a Japanese summary. The author distinguishes the **unit group** (単数群) from the **value group** (値群). Page 9 makes a Witt-ring analogy. Page 11 places the tuple of square powers on the source side of the theta link. These distinctions lead to a concrete test.

@@ -26,6 +26,10 @@ The [blind matrix experiment](matrix-pairs/README.md) turns the three readings a
 
 The matrix questions test deductions from explicit assumptions. They do not supply an interpretation of an omitted word in the Japanese text.
 
+The [Frobenius follow-up](frobenius-pairs/README.md) turns one matrix question into seven further pairs. For example, does the number of possible observations change if we replace “ghosts” with “ordinary coefficients” at exactly the same precision? The [worked comparison](frobenius-pairs/KEY.md#precision) gives the two counts. The [answer archive](frobenius-pairs/ANSWERS.md#precision) shows how each model defended its verdict.
+
+[What does it mean to satisfy a Frobenius test?](frobenius-pairs/DIAGNOSTICS.md) Five proposed counterexamples fail the same first-ghost check. The follow-up turns those failures and a mistake in our own draft into four more language tests. The last asks whether [changing the derivative](frobenius-pairs/CALCULUS.md) can distinguish two series whose original readings agree at every index modulo 81.
+
 ## Masked-text experiment
 
 The [KMNIST project](https://github.com/rois-codh/kmnist#kuzushiji-mnist) supplies ten historical hiragana classes. Its [label inventory](https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist_classmap.csv) is おきすつなはまやれを. The separate Kuzushiji-Kanji dataset covers 3,832 character classes. Recognizing a written character and inferring a new logical condition from surrounding text are different tasks.
