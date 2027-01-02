@@ -34,6 +34,10 @@ The [Frobenius follow-up](frobenius-pairs/README.md) turns one matrix question i
 
 In the [two-reading experiment](two-readings/README.md) the answer changes when a Lipschitz family has two parameters instead of one. This is another way to test the difference between “for each pair, choose a parameter” and “choose one parameter for all pairs.” Only one of the three models earned full credit on both [launch questions](two-readings/ANSWERS.md#launch). The [proofs](two-readings/KEY.md#launch) explain why the number of parameters matters.
 
+## Can a model check the same witness twice?
+
+The [simultaneous constraints study](simultaneous/README.md) reuses Luna's two failed polynomials. A single template must repair both, with different signed multipliers allowed. Changing only the cost cap from 182 to 183 reverses the answer while leaving the optimal template unchanged. Compare the [independent answers](simultaneous/ANSWERS.md#repair) with the [optimality proof](simultaneous/KEY.md#repair).
+
 ## Masked-text experiment
 
 The [KMNIST project](https://github.com/rois-codh/kmnist#kuzushiji-mnist) supplies ten historical hiragana classes. Its [label inventory](https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist_classmap.csv) is おきすつなはまやれを. The separate Kuzushiji-Kanji dataset covers 3,832 character classes. Recognizing a written character and inferring a new logical condition from surrounding text are different tasks.

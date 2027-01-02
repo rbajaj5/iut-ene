@@ -61,6 +61,8 @@ There is a mathematical difference between a common **matrix** and a common **ru
 
 [What can two readings recover?](two-readings/README.md) Seven pairs inspired by three Navier–Stokes calculations test when a response is unique, how stable the recovery is and whether one choice works across all measurements. In the [point evaluation pair](two-readings/KEY.md#endpoint), two proposed counterexamples match the first integral and miss the second. A [separate check of Alpöge and Buckmaster’s method](two-readings/ALPOGE.md) counts the freedom left after compressing their scalar constraints.
 
+[Can one choice satisfy both readings at once?](simultaneous/README.md) The two failed polynomials above become the inputs to seven new paired tests. One asks for the cheapest common correction. Others ask whether a single pair of constraint fields, a shared error budget or a projected fixed point can satisfy both requirements. The [source equations](simultaneous/SOURCES.md) distinguish the Alpöge–Buckmaster hypotheses from the changes made for these tests.
+
 ## Start with the units
 
 [望月新一の日本語講義録と本稿の仮定](sources.md) records the primary text, with page links and a Japanese summary. The author distinguishes the **unit group** (単数群) from the **value group** (値群). Page 9 makes a Witt-ring analogy. Page 11 places the tuple of square powers on the source side of the theta link. These distinctions lead to a concrete test.
