@@ -30,6 +30,10 @@ The [Frobenius follow-up](frobenius-pairs/README.md) turns one matrix question i
 
 [What does it mean to satisfy a Frobenius test?](frobenius-pairs/DIAGNOSTICS.md) Five proposed counterexamples fail the same first-ghost check. The follow-up turns those failures and a mistake in our own draft into four more language tests. The last asks whether [changing the derivative](frobenius-pairs/CALCULUS.md) can distinguish two series whose original readings agree at every index modulo 81.
 
+## Does matching every pair of readings give one common solution?
+
+In the [two-reading experiment](two-readings/README.md) the answer changes when a Lipschitz family has two parameters instead of one. This is another way to test the difference between “for each pair, choose a parameter” and “choose one parameter for all pairs.” Only one of the three models earned full credit on both [launch questions](two-readings/ANSWERS.md#launch). The [proofs](two-readings/KEY.md#launch) explain why the number of parameters matters.
+
 ## Masked-text experiment
 
 The [KMNIST project](https://github.com/rois-codh/kmnist#kuzushiji-mnist) supplies ten historical hiragana classes. Its [label inventory](https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist_classmap.csv) is おきすつなはまやれを. The separate Kuzushiji-Kanji dataset covers 3,832 character classes. Recognizing a written character and inferring a new logical condition from surrounding text are different tasks.

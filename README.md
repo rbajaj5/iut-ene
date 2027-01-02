@@ -59,6 +59,8 @@ There is a mathematical difference between a common **matrix** and a common **ru
 
 [What happens if we leave out 3?](frobenius-pairs/README.md) The [general classification](frobenius-pairs/THEOREM.md) works for any set of omitted primes. Over the 3-adics, the ghost at 9 must match the one at 3 modulo 9. Seven new pairs ask which extra tests recover uniqueness and how much precision the ghosts retain. A [chain-rule calculation](frobenius-pairs/CALCULUS.md) recovers ordinary coefficients by pairing the original derivative with the derivative of the reciprocal.
 
+[What can two readings recover?](two-readings/README.md) Seven pairs inspired by three Navier–Stokes calculations test when a response is unique, how stable the recovery is and whether one choice works across all measurements. In the [point evaluation pair](two-readings/KEY.md#endpoint), two proposed counterexamples match the first integral and miss the second. A [separate check of Alpöge and Buckmaster’s method](two-readings/ALPOGE.md) counts the freedom left after compressing their scalar constraints.
+
 ## Start with the units
 
 [望月新一の日本語講義録と本稿の仮定](sources.md) records the primary text, with page links and a Japanese summary. The author distinguishes the **unit group** (単数群) from the **value group** (値群). Page 9 makes a Witt-ring analogy. Page 11 places the tuple of square powers on the source side of the theta link. These distinctions lead to a concrete test.
